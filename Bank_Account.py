@@ -30,7 +30,7 @@ class BankAccount:
         print(f"Current balance: {self.balance}")
 
     def display_info(self):
-        print("\n----- Account Information -----")
+        print("----- Account Information -----")
         print(f"Account Number: {self.account_number}")
         print(f"Owner Name: {self.owner_name}")
         print(f"Balance: {self.balance}")
